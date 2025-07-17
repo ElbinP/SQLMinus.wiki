@@ -1,3 +1,9 @@
+# SQLMinus
+
+<img width="1840" height="1122" alt="Screenshot 2025-07-17 at 1 20 13 PM" src="https://github.com/user-attachments/assets/0e00ebf5-be1a-4e7e-99a3-7b11a7d6c014" />
+
+
+## Download
 
 <img width="275" height="92" alt="image" src="https://github.com/user-attachments/assets/e8ae5703-9d8c-422c-815d-b8be0316e389" />
 
