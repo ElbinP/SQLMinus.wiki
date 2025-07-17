@@ -2,6 +2,9 @@
 
 <img alt="Screenshot 2025-07-17 at 1 20 13 PM" src="https://github.com/user-attachments/assets/0e00ebf5-be1a-4e7e-99a3-7b11a7d6c014" />
 
+## Prerequisite
+
+Download and install [Temurin](https://adoptium.net/installation) or any other JDK available for your OS.
 
 ## Download
 
