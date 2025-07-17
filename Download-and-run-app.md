@@ -2,11 +2,11 @@
 
 <img alt="Screenshot 2025-07-17 at 1 20 13 PM" src="https://github.com/user-attachments/assets/0e00ebf5-be1a-4e7e-99a3-7b11a7d6c014" />
 
-## Prerequisite
+## Prerequisite (Install Java)
 
 Download and install [Temurin](https://adoptium.net/installation) or any other JDK available for your OS.
 
-## Download
+## Download SQLMinus
 
 <img width="275" height="92" alt="image" src="https://github.com/user-attachments/assets/e8ae5703-9d8c-422c-815d-b8be0316e389" />
 
