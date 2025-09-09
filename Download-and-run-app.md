@@ -39,9 +39,16 @@ Provide password or use Touch ID
 
 ## Connecting to Presto
 
+#### Download Presto JDBC jar
+
 Download the [Presto JDBC jar](https://repo1.maven.org/maven2/com/facebook/presto/presto-jdbc/0.294/presto-jdbc-0.294.jar). Add it to drivers
 
 <img width="1726" alt="image" src="https://github.com/user-attachments/assets/60bec348-decd-48a9-9c2e-092f4c16284e" />
+
+#### Enter connection details
+
+<img width="1286" height="175" alt="image" src="https://github.com/user-attachments/assets/47b3490d-214f-45c5-83c6-2108df9289b8" />
+
 
 Connect string : `jdbc:presto://<presto-hostname>:<presto-port>?SSL=true&SSLTrustStorePath=<path-to-jks>&SSLTrustStorePassword=<truststore password>`
 
